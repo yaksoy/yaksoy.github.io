@@ -19,11 +19,11 @@
   
 
   
-    ,{
-      "title"			: "Code & Data",
-      "link"			: "https://yaksoy.github.io/code/",
-      "excerpt"		: "Public Implementations"
-    }
+
+  
+
+  
+
   
 
   
@@ -151,6 +151,12 @@
   
 
   
+
+  
+
+  
+
+  
     ,{
       "title"			: "Media Releases",
       "link"			: "https://yaksoy.github.io/media/",
@@ -216,6 +222,8 @@
       "link"			: "https://yaksoy.github.io/themes/",
       "excerpt"		: "Research Themes"
     }
+  
+
   
 
   
